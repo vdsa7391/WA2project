@@ -69,7 +69,7 @@ function HomePage({ user }) {
   return (
     <Container fluid className="mt-4 px-4">
       <div className="text-center mb-5">
-        <h1 className="display-4">📅 Yearly Recap</h1>
+        <h1 className="display-4">📅 Let's Recap</h1>
         <p className="lead">Explore amazing year-in-review stories from our community</p>
         {user && (
           <Link to="/create">
